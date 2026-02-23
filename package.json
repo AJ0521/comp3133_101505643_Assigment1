@@ -1,0 +1,34 @@
+{
+  "name": "employee-management-system",
+  "version": "1.0.0",
+  "description": "COMP3133 Assignment 1 - Employee Management System with GraphQL, Express, MongoDB",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [
+    "graphql",
+    "express",
+    "mongodb",
+    "employee-management"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "apollo-server-express": "^3.13.0",
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.9.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^4.21.0",
+    "express-validator": "^7.3.1",
+    "graphql": "^16.12.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.2.1",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
